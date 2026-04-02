@@ -1,0 +1,16 @@
+name: ai-billiards
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge/
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+  - nodefaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pybullet      # ✅ 移到这里，Conda 会直接下载编译好的 .exe/.dll
+  - gymnasium     # ✅ 移到这里，减少 Pip 的负担
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - torchaudio

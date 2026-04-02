@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python src/billiards_physics.py)",
+      "Bash(python -c \":*)",
+      "Bash(python src/envs/billiards_env.py)",
+      "Bash(python main.py)",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)"
+    ]
+  }
+}
